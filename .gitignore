@@ -1,0 +1,13 @@
+# Archivos sensibles y base de datos local
+.env
+*.db
+
+# Apuntes privados y guías de estudio locales
+apuntes_privados/
+Guia_Coloquial*
+
+# Caché y entornos virtuales de Python
+__pycache__/
+*.pyc
+.venv/
+venv/
